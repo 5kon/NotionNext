@@ -1,0 +1,263 @@
+yarn run v1.22.22
+$ cross-env BUILD_MODE=true next build
+Prepared Notion build session build-1779418477839-291
+[Locales] 02ab3b8678004aa69e9e415905ef32a5
+[Locales] en:7c1d570661754c8fbc568e00a01fd70e
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+  ▲ Next.js 14.2.35
+  - Experiments (use with caution):
+    · scrollRestoration
+
+   Skipping linting
+   Checking validity of types ...
+   Creating an optimized production build ...
+[ThemeResolver][webpack] {"note":"Layouts load via dynamic import(@/themes/<name>). Theme folder follows runtime NEXT_PUBLIC_THEME / Notion; no compile-time @theme-components alias.","envTheme":null,"configTheme":"simple","themeFolderPath":"/vercel/sandbox/primary/themes/simple"}
+Browserslist: browsers data (caniuse-lite) is 11 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled successfully
+   Collecting page data ...
+[BuildEnv] {"prefetchEnabled":true,"prefetchConcurrency":8,"notionRateMaxPerMinute":50,"notionRateMinIntervalMs":300,"staticPageGenerationTimeoutSec":300}
+[Cache][FILE][pid:374] MISS key:build_static_paths_all_pages_default_02ab3b8678004aa69e9e415905ef32a5,en:7c1d570661754c8fbc568e00a01fd70e cache miss, fetch from source
+[Cache][FILE][pid:374] MISS key:global_data_default_02ab3b8678004aa69e9e415905ef32a5,en:7c1d570661754c8fbc568e00a01fd70e cache miss, fetch from source
+[Cache][FILE][pid:374] MISS key:site_02ab3b8678004aa69e9e415905ef32a5 cache miss, fetch from source
+获取全站数据  02ab3b8678004aa69e9e415905ef32a5
+[Cache][FILE][pid:374] MISS key:page_block_02ab3b8678004aa69e9e415905ef32a5 cache miss, fetch from source
+[API-->>请求] from:slug-paths id:02ab3b8678004aa69e9e415905ef32a5 
+[API<<--响应] 耗时:1156ms - from:slug-paths
+[Cache][FILE][pid:374] SET key:page_block_02ab3b8678004aa69e9e415905ef32a5 cache stored by lock holder
+[1779418562048-lng7do] 🕒 开始 convertNotionToSiteData from: slug-paths @ 2026-05-22T02:56:02.048Z
+[1779418562048-lng7do] ⏱ adapterNotionBlockMap 耗时: 1ms @ 2026-05-22T02:56:02.049Z
+[1779418562048-lng7do] ⏱ Collection 初始化耗时: 0ms @ 2026-05-22T02:56:02.049Z
+[Batch] START total ids: 41
+
+[Batch] processing 0 ~ 30
+[API-->>批量请求] 30
+[API<<--批量响应] size:30 耗时:355ms blocks:30
+
+[Batch] processing 30 ~ 41
+[API-->>批量请求] 11
+[API<<--批量响应] size:11 耗时:353ms blocks:11
+[1779418562048-lng7do] ⏱ fetchInBatches + adapter 耗时: 811ms @ 2026-05-22T02:56:02.860Z
+[1779418562048-lng7do] ⏱ collectionData 构建耗时: 12ms @ 2026-05-22T02:56:02.872Z
+[Notion配置] ✅: { id: '8f4fe6b1-7a9e-43e0-bcfb-6edb50f10a62', title: '配置中心' }
+[Cache][FILE][pid:374] MISS key:page_block_8f4fe6b1-7a9e-43e0-bcfb-6edb50f10a62 cache miss, fetch from source
+[API-->>请求] from:config-table id:8f4fe6b1-7a9e-43e0-bcfb-6edb50f10a62 
+[API<<--响应] 耗时:798ms - from:config-table
+[Cache][FILE][pid:374] SET key:page_block_8f4fe6b1-7a9e-43e0-bcfb-6edb50f10a62 cache stored by lock holder
+[1779418562048-lng7do] ⏱ 配置站点信息耗时: 803ms @ 2026-05-22T02:56:03.675Z
+[Cache][FILE][pid:374] MISS key:page_block_571f2540-eb8a-42ee-84f5-85f1583430ae cache miss, fetch from source
+[API-->>请求] from:data-notice id:571f2540-eb8a-42ee-84f5-85f1583430ae 
+[API<<--响应] 耗时:421ms - from:data-notice
+[Cache][FILE][pid:374] SET key:page_block_571f2540-eb8a-42ee-84f5-85f1583430ae cache stored by lock holder
+[1779418562048-lng7do] ⏱ 其他数据生成耗时: 424ms @ 2026-05-22T02:56:04.099Z
+[1779418562048-lng7do] ✅ convertNotionToSiteData 完成，总耗时: 2051ms @ 2026-05-22T02:56:04.099Z
+[Cache][FILE][pid:374] SET key:site_02ab3b8678004aa69e9e415905ef32a5 cache stored by lock holder
+[Cache][FILE][pid:374] SET key:global_data_default_02ab3b8678004aa69e9e415905ef32a5,en:7c1d570661754c8fbc568e00a01fd70e cache stored by lock holder
+[Cache][FILE][pid:374] SET key:build_static_paths_all_pages_default_02ab3b8678004aa69e9e415905ef32a5,en:7c1d570661754c8fbc568e00a01fd70e cache stored by lock holder
+   Generating static pages (0/61) ...
+[article/guide-1779418571176] 🕒 开始解析文章: article/guide @ 2026-05-22T02:56:11.176Z
+[Cache][FILE][pid:374] MISS key:global_data_zh-CN_02ab3b8678004aa69e9e415905ef32a5,en:7c1d570661754c8fbc568e00a01fd70e cache miss, fetch from source
+[Cache][FILE][pid:374] SET key:global_data_zh-CN_02ab3b8678004aa69e9e415905ef32a5,en:7c1d570661754c8fbc568e00a01fd70e cache stored by lock holder
+[article/guide-1779418571176] ⏱ fetchGlobalAllData 耗时: 20ms @ 2026-05-22T02:56:11.196Z
+[Cache][FILE][pid:374] MISS key:page_block_f5dd304c-8c81-40dc-ba37-9c1d7399e15e cache miss, fetch from source
+[API-->>请求] from:slug-props-article/guide id:f5dd304c-8c81-40dc-ba37-9c1d7399e15e 
+[API<<--响应] 耗时:147ms - from:slug-props-article/guide
+[Cache][FILE][pid:374] SET key:page_block_f5dd304c-8c81-40dc-ba37-9c1d7399e15e cache stored by lock holder
+[article/guide-1779418571176] ⏱ ensureBlockMap 耗时: 150ms @ 2026-05-22T02:56:11.347Z
+[article/guide-1779418571176] ✅ 完成解析文章: article/guide, 总耗时: 172ms @ 2026-05-22T02:56:11.348Z
+[article/example-1-1779418571530] 🕒 开始解析文章: article/example-1 @ 2026-05-22T02:56:11.530Z
+[article/example-1-1779418571530] ⏱ fetchGlobalAllData 耗时: 2ms @ 2026-05-22T02:56:11.532Z
+[Cache][FILE][pid:374] MISS key:page_block_a6271da0-6b8f-47a3-9735-e8fa770f1d9f cache miss, fetch from source
+[API-->>请求] from:slug-props-article/example-1 id:a6271da0-6b8f-47a3-9735-e8fa770f1d9f 
+[API<<--响应] 耗时:1038ms - from:slug-props-article/example-1
+[Cache][FILE][pid:374] SET key:page_block_a6271da0-6b8f-47a3-9735-e8fa770f1d9f cache stored by lock holder
+[article/example-1-1779418571530] ⏱ ensureBlockMap 耗时: 1043ms @ 2026-05-22T02:56:12.575Z
+[article/example-1-1779418571530] ✅ 完成解析文章: article/example-1, 总耗时: 1046ms @ 2026-05-22T02:56:12.576Z
+Warning: data for page "/[prefix]/[slug]" (path "/article/example-1") is 164 kB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+See more info here: https://nextjs.org/docs/messages/large-page-data
+[article/example-2-1779418572800] 🕒 开始解析文章: article/example-2 @ 2026-05-22T02:56:12.800Z
+[article/example-2-1779418572800] ⏱ fetchGlobalAllData 耗时: 7ms @ 2026-05-22T02:56:12.807Z
+[Cache][FILE][pid:374] MISS key:page_block_4d7cafcd-57a4-4255-90c5-821a6f40dfe8 cache miss, fetch from source
+[API-->>请求] from:slug-props-article/example-2 id:4d7cafcd-57a4-4255-90c5-821a6f40dfe8 
+[API<<--响应] 耗时:223ms - from:slug-props-article/example-2
+[Cache][FILE][pid:374] SET key:page_block_4d7cafcd-57a4-4255-90c5-821a6f40dfe8 cache stored by lock holder
+[article/example-2-1779418572800] ⏱ ensureBlockMap 耗时: 225ms @ 2026-05-22T02:56:13.032Z
+[article/example-2-1779418572800] ✅ 完成解析文章: article/example-2, 总耗时: 232ms @ 2026-05-22T02:56:13.032Z
+[article/example-3-1779418573335] 🕒 开始解析文章: article/example-3 @ 2026-05-22T02:56:13.335Z
+[article/example-3-1779418573335] ⏱ fetchGlobalAllData 耗时: 2ms @ 2026-05-22T02:56:13.337Z
+[Cache][FILE][pid:374] MISS key:page_block_dc4f233c-5ec9-4ba8-b943-2e5e1f408ad6 cache miss, fetch from source
+[API-->>请求] from:slug-props-article/example-3 id:dc4f233c-5ec9-4ba8-b943-2e5e1f408ad6 
+[API<<--响应] 耗时:153ms - from:slug-props-article/example-3
+[Cache][FILE][pid:374] SET key:page_block_dc4f233c-5ec9-4ba8-b943-2e5e1f408ad6 cache stored by lock holder
+[article/example-3-1779418573335] ⏱ ensureBlockMap 耗时: 155ms @ 2026-05-22T02:56:13.492Z
+[article/example-3-1779418573335] ✅ 完成解析文章: article/example-3, 总耗时: 157ms @ 2026-05-22T02:56:13.492Z
+[article/example-4-1779418574238] 🕒 开始解析文章: article/example-4 @ 2026-05-22T02:56:14.238Z
+[article/example-4-1779418574238] ⏱ fetchGlobalAllData 耗时: 2ms @ 2026-05-22T02:56:14.240Z
+[Cache][FILE][pid:374] MISS key:page_block_db0e0da3-a27e-445c-9f69-9c95b33a52bc cache miss, fetch from source
+[API-->>请求] from:slug-props-article/example-4 id:db0e0da3-a27e-445c-9f69-9c95b33a52bc 
+[API<<--响应] 耗时:131ms - from:slug-props-article/example-4
+[Cache][FILE][pid:374] SET key:page_block_db0e0da3-a27e-445c-9f69-9c95b33a52bc cache stored by lock holder
+[article/example-4-1779418574238] ⏱ ensureBlockMap 耗时: 132ms @ 2026-05-22T02:56:14.372Z
+[article/example-4-1779418574238] ✅ 完成解析文章: article/example-4, 总耗时: 134ms @ 2026-05-22T02:56:14.372Z
+[article/example-9-1779418574528] 🕒 开始解析文章: article/example-9 @ 2026-05-22T02:56:14.528Z
+[article/example-9-1779418574528] ⏱ fetchGlobalAllData 耗时: 6ms @ 2026-05-22T02:56:14.534Z
+[Cache][FILE][pid:374] MISS key:page_block_21622ac5-95e6-455a-a91d-9d762a88963e cache miss, fetch from source
+[API-->>请求] from:slug-props-article/example-9 id:21622ac5-95e6-455a-a91d-9d762a88963e 
+[API<<--响应] 耗时:269ms - from:slug-props-article/example-9
+[Cache][FILE][pid:374] SET key:page_block_21622ac5-95e6-455a-a91d-9d762a88963e cache stored by lock holder
+[article/example-9-1779418574528] ⏱ ensureBlockMap 耗时: 270ms @ 2026-05-22T02:56:14.804Z
+[article/example-9-1779418574528] ✅ 完成解析文章: article/example-9, 总耗时: 276ms @ 2026-05-22T02:56:14.804Z
+   Generating static pages (15/61) 
+[dashboard-1779418576351] 🕒 开始解析文章: dashboard @ 2026-05-22T02:56:16.351Z
+[dashboard-1779418576351] ⏱ fetchGlobalAllData 耗时: 2ms @ 2026-05-22T02:56:16.353Z
+[dashboard-1779418576351] ✅ 完成解析文章: dashboard, 总耗时: 2ms @ 2026-05-22T02:56:16.353Z
+[dashboard-1779418576658] 🕒 开始解析文章: dashboard @ 2026-05-22T02:56:16.658Z
+[dashboard-1779418576658] ⏱ fetchGlobalAllData 耗时: 2ms @ 2026-05-22T02:56:16.660Z
+[dashboard-1779418576658] ✅ 完成解析文章: dashboard, 总耗时: 2ms @ 2026-05-22T02:56:16.660Z
+[dashboard-1779418577083] 🕒 开始解析文章: dashboard @ 2026-05-22T02:56:17.084Z
+[dashboard-1779418577083] ⏱ fetchGlobalAllData 耗时: 1ms @ 2026-05-22T02:56:17.085Z
+[dashboard-1779418577083] ✅ 完成解析文章: dashboard, 总耗时: 1ms @ 2026-05-22T02:56:17.085Z
+[dashboard-1779418577289] 🕒 开始解析文章: dashboard @ 2026-05-22T02:56:17.289Z
+[dashboard-1779418577289] ⏱ fetchGlobalAllData 耗时: 3ms @ 2026-05-22T02:56:17.292Z
+[dashboard-1779418577289] ✅ 完成解析文章: dashboard, 总耗时: 3ms @ 2026-05-22T02:56:17.292Z
+[dashboard-1779418577341] 🕒 开始解析文章: dashboard @ 2026-05-22T02:56:17.341Z
+[dashboard-1779418577341] ⏱ fetchGlobalAllData 耗时: 2ms @ 2026-05-22T02:56:17.343Z
+[dashboard-1779418577341] ✅ 完成解析文章: dashboard, 总耗时: 2ms @ 2026-05-22T02:56:17.343Z
+[dashboard-1779418577758] 🕒 开始解析文章: dashboard @ 2026-05-22T02:56:17.758Z
+[dashboard-1779418577758] ⏱ fetchGlobalAllData 耗时: 2ms @ 2026-05-22T02:56:17.760Z
+[dashboard-1779418577758] ✅ 完成解析文章: dashboard, 总耗时: 2ms @ 2026-05-22T02:56:17.760Z
+[dashboard-1779418578227] 🕒 开始解析文章: dashboard @ 2026-05-22T02:56:18.227Z
+[dashboard-1779418578227] ⏱ fetchGlobalAllData 耗时: 2ms @ 2026-05-22T02:56:18.229Z
+[dashboard-1779418578227] ✅ 完成解析文章: dashboard, 总耗时: 2ms @ 2026-05-22T02:56:18.229Z
+   Generating static pages (30/61) 
+[Cache][FILE][pid:374] MISS key:global_data_en_02ab3b8678004aa69e9e415905ef32a5,en:7c1d570661754c8fbc568e00a01fd70e cache miss, fetch from source
+[Cache][FILE][pid:374] MISS key:site_7c1d570661754c8fbc568e00a01fd70e cache miss, fetch from source
+获取全站数据  7c1d570661754c8fbc568e00a01fd70e
+[Cache][FILE][pid:374] MISS key:page_block_7c1d570661754c8fbc568e00a01fd70e cache miss, fetch from source
+[API-->>请求] from:404 id:7c1d570661754c8fbc568e00a01fd70e 
+[API<<--响应] 耗时:716ms - from:404
+[Cache][FILE][pid:374] SET key:page_block_7c1d570661754c8fbc568e00a01fd70e cache stored by lock holder
+[1779418581633-qeslap] 🕒 开始 convertNotionToSiteData from: 404 @ 2026-05-22T02:56:21.633Z
+[1779418581633-qeslap] ⏱ adapterNotionBlockMap 耗时: 0ms @ 2026-05-22T02:56:21.633Z
+[1779418581633-qeslap] ⏱ Collection 初始化耗时: 0ms @ 2026-05-22T02:56:21.633Z
+[Batch] START total ids: 41
+
+[Batch] processing 0 ~ 30
+[API-->>批量请求] 30
+[API<<--批量响应] size:30 耗时:337ms blocks:30
+
+[Batch] processing 30 ~ 41
+[API-->>批量请求] 11
+[API<<--批量响应] size:11 耗时:350ms blocks:11
+[1779418581633-qeslap] ⏱ fetchInBatches + adapter 耗时: 802ms @ 2026-05-22T02:56:22.435Z
+[1779418581633-qeslap] ⏱ collectionData 构建耗时: 36ms @ 2026-05-22T02:56:22.471Z
+[Cache][FILE][pid:374] MISS key:page_block_fe399f12-7891-4e46-8cef-f8b3a9e15d1d cache miss, fetch from source
+[API-->>请求] from:config-table id:fe399f12-7891-4e46-8cef-f8b3a9e15d1d 
+[Notion配置] ✅: { id: 'fe399f12-7891-4e46-8cef-f8b3a9e15d1d', title: 'Config Center' }
+[API<<--响应] 耗时:586ms - from:config-table
+[Cache][FILE][pid:374] SET key:page_block_fe399f12-7891-4e46-8cef-f8b3a9e15d1d cache stored by lock holder
+[1779418581633-qeslap] ⏱ 配置站点信息耗时: 590ms @ 2026-05-22T02:56:23.061Z
+[Cache][FILE][pid:374] MISS key:page_block_496bcc18-a74d-4ab2-84d4-37ef4a4f4ffe cache miss, fetch from source
+[API-->>请求] from:data-notice id:496bcc18-a74d-4ab2-84d4-37ef4a4f4ffe 
+[API<<--响应] 耗时:447ms - from:data-notice
+[Cache][FILE][pid:374] SET key:page_block_496bcc18-a74d-4ab2-84d4-37ef4a4f4ffe cache stored by lock holder
+[1779418581633-qeslap] ⏱ 其他数据生成耗时: 448ms @ 2026-05-22T02:56:23.509Z
+[1779418581633-qeslap] ✅ convertNotionToSiteData 完成，总耗时: 1876ms @ 2026-05-22T02:56:23.509Z
+[Cache][FILE][pid:374] SET key:site_7c1d570661754c8fbc568e00a01fd70e cache stored by lock holder
+[Cache][FILE][pid:374] SET key:global_data_en_02ab3b8678004aa69e9e415905ef32a5,en:7c1d570661754c8fbc568e00a01fd70e cache stored by lock holder
+   Generating static pages (45/61) 
+[RSS订阅] 生成/rss/feed.xml
+[Cache][FILE][pid:374] MISS key:page_block_16500013-ac92-4537-9012-46d8ff7dae03 cache miss, fetch from source
+[API-->>请求] from:rss-content id:16500013-ac92-4537-9012-46d8ff7dae03 
+[API<<--响应] 耗时:118ms - from:rss-content
+[Cache][FILE][pid:374] SET key:page_block_16500013-ac92-4537-9012-46d8ff7dae03 cache stored by lock holder
+[Cache][FILE][pid:374] MISS key:page_block_54ea2a2c-9b91-4457-8f20-d29ebe384529 cache miss, fetch from source
+[API-->>请求] from:rss-content id:54ea2a2c-9b91-4457-8f20-d29ebe384529 
+[API<<--响应] 耗时:425ms - from:rss-content
+[Cache][FILE][pid:374] SET key:page_block_54ea2a2c-9b91-4457-8f20-d29ebe384529 cache stored by lock holder
+[Cache][FILE][pid:374] MISS key:page_block_87c18f9d-1c7e-47b0-89b9-fae9e38b6ce9 cache miss, fetch from source
+[API-->>请求] from:rss-content id:87c18f9d-1c7e-47b0-89b9-fae9e38b6ce9 
+[API<<--响应] 耗时:431ms - from:rss-content
+[Cache][FILE][pid:374] SET key:page_block_87c18f9d-1c7e-47b0-89b9-fae9e38b6ce9 cache stored by lock holder
+Warning: data for page "/" is 315 kB which exceeds the threshold of 128 kB, this amount of data can reduce performance.
+See more info here: https://nextjs.org/docs/messages/large-page-data
+ ✓ Generating static pages (61/61)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (pages)                                        Size     First Load JS
+┌ ● /                                                364 B           184 kB
+├   /_app                                            0 B             184 kB
+├ ● /[prefix]                                        202 B           196 kB
+├ ● /[prefix]/[slug] (ISR: 60 Seconds) (2587 ms)     304 B           196 kB
+├   ├ /zh-CN/article/example-1 (1174 ms)
+├   ├ /zh-CN/article/example-9 (372 ms)
+├   ├ /zh-CN/article/guide
+├   ├ /zh-CN/article/example-2
+├   ├ /zh-CN/article/example-3
+├   └ /zh-CN/article/example-4
+├ ● /[prefix]/[slug]/[...suffix]                     310 B           196 kB
+├ ○ /404                                             362 B           184 kB
+├ ○ /500 (374 ms)                                    330 B           184 kB
+├ ƒ /api/auth/callback/notion                        0 B             184 kB
+├ ƒ /api/cache                                       0 B             184 kB
+├ ƒ /api/claude/contribution-refresh                 0 B             184 kB
+├ ƒ /api/subscribe                                   0 B             184 kB
+├ ƒ /api/user                                        0 B             184 kB
+├ ● /archive                                         516 B           184 kB
+├ ƒ /auth                                            379 B           197 kB
+├ ● /auth/result                                     395 B           197 kB
+├ ● /category                                        383 B           184 kB
+├ ● /category/[category] (ISR: 60 Seconds)           386 B           184 kB
+├   ├ /zh-CN/category/知行合一
+├   ├ /zh-CN/category/技术分享
+├   └ /zh-CN/category/心情随笔
+├ ● /category/[category]/page/[page]                 395 B           184 kB
+├ ● /dashboard/[[...index]] (ISR: 60 Seconds)        837 B           184 kB
+├   ├ /zh-CN/dashboard
+├   ├ /zh-CN/dashboard/membership
+├   ├ /zh-CN/dashboard/balance
+├   └ [+4 more paths]
+├ ● /page/[page]                                     378 B           184 kB
+├ ● /search                                          543 B           184 kB
+├ ● /search/[keyword] (ISR: 60 Seconds)              380 B           184 kB
+├   └ /zh-CN/search/NotionNext
+├ ● /search/[keyword]/page/[page] (ISR: 60 Seconds)  410 B           184 kB
+├   └ /zh-CN/search/NotionNext/page/1
+├ ● /sign-in/[[...index]] (ISR: 60 Seconds)          384 B           184 kB
+├   ├ /zh-CN/sign-in
+├   └ /zh-CN/sign-in/factor-one
+├ ● /sign-up/[[...index]] (ISR: 60 Seconds)          385 B           184 kB
+├   ├ /zh-CN/sign-up
+├   └ /zh-CN/sign-up/sign-up
+├ ƒ /sitemap.xml                                     253 B           184 kB
+├ ● /tag                                             393 B           184 kB
+├ ● /tag/[tag] (ISR: 60 Seconds)                     378 B           184 kB
+├   ├ /zh-CN/tag/推荐
+├   ├ /zh-CN/tag/文字
+├   ├ /zh-CN/tag/工具
+├   └ [+5 more paths]
+└ ● /tag/[tag]/page/[page]                           386 B           184 kB
++ First Load JS shared by all                        220 kB
+  ├ chunks/framework-22c76c6e1a554a8b.js             44.9 kB
+  ├ chunks/main-448999b8a849ac8a.js                  39.8 kB
+  ├ chunks/pages/_app-2dba40b2531ff63a.js            82.8 kB
+  ├ chunks/webpack-a62e0803dde78d0d.js               16.2 kB
+  └ css/6438e798204d56a7.css                         36.4 kB
+
+ƒ Middleware                                         70.3 kB
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses getStaticProps)
+   (ISR)      incremental static regeneration (uses revalidate in getStaticProps)
+ƒ  (Dynamic)  server-rendered on demand
+
+Done in 117.86s.
